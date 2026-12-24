@@ -1,5 +1,5 @@
 import github from "../assets/github.svg";
-import managment from "../assets/managment-system";
+import managment from "../assets/managment-system.png";
 import Ecommerce from "../assets/ecommerce.png";
 import portfolio from "../assets/portfolio.png";
 
@@ -18,7 +18,7 @@ function Projects() {
       tag: "React App",
       description:
         "A full-stack MERN-based Project Management System designed to manage projects, assign tasks, track progress, and streamline team collaboration.",
-      image: Travel,
+      image: managment,
       repository: "https://github.com/renishkorat/project-managment",
     },
     {
